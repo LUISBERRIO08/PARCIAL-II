@@ -43,6 +43,9 @@ class Personaje:
         objetivo.recibir_daño(daño)
         print(f"{self.nombre} hace {daño} de daño a {objetivo.nombre}")
 
+    def curarse(self):
+        return False
+
 
 class Guerrero(Personaje):
     def atacar(self, objetivo):
